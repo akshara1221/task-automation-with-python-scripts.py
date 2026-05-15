@@ -1,0 +1,60 @@
+welcome to company records
+
+employee 1
+name: rahul
+email: rahul123@gmail.com
+
+employee 2
+name: sneha
+email: sneha.work@yahoo.com
+
+employee 3
+name: arjun
+email: arjun.office@outlook.com
+
+employee 4
+name: priya
+email: priya2025@gmail.com
+
+employee 5
+name: rohan
+email: rohan.helpdesk@yahoo.com
+
+employee 6
+name: kavya
+email: kavya.hr@gmail.com
+
+employee 7
+name: aman
+email: aman.tech@outlook.com
+
+employee 8
+name: divya
+email: divya_info@yahoo.com
+
+employee 9
+name: nikhil
+email: nikhil123@gmail.com
+
+employee 10
+name: ananya
+email: ananya.office@outlook.com
+
+customer support emails:
+supportteam@gmail.com
+helpdesk@yahoo.com
+contactus@company.com
+
+temporary notes:
+meeting at 10am
+submit report before friday
+office number 204
+
+more emails:
+marketing.team@gmail.com
+salesdept@yahoo.com
+admin@company.org
+pythonlearner123@gmail.com
+developer.help@outlook.com
+networkadmin@yahoo.com
+projectmanager@gmail.com
